@@ -89,7 +89,8 @@ credit-finance-eda/
 ├── requirements.txt
 ├── .gitignore
 ├── data/
-│   └── README.md
+│   ├── README.md
+│   └── core_field_dictionary.csv
 ├── docs/
 │   └── findings.md
 └── notebooks/
