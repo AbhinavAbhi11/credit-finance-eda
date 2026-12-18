@@ -1,0 +1,15 @@
+# Applicant-level raw datasets: obtain from authorized source only
+application_data.csv
+previous_application.csv
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
