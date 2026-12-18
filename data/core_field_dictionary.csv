@@ -1,0 +1,19 @@
+field,source_table,description,special
+SK_ID_CURR,application_data,Unique identifier for the current loan application,hashed
+TARGET,application_data,"1 = recorded payment difficulties; 0 = all other cases",binary target
+NAME_CONTRACT_TYPE,application_data,Contract product type such as cash or revolving,
+AMT_INCOME_TOTAL,application_data,Applicant's total income,
+AMT_CREDIT,application_data,Loan credit amount,
+AMT_ANNUITY,application_data,Loan annuity amount,
+AMT_GOODS_PRICE,application_data,Goods price associated with consumer loan,
+NAME_INCOME_TYPE,application_data,Applicant income category,
+NAME_EDUCATION_TYPE,application_data,Applicant highest education level,
+OCCUPATION_TYPE,application_data,Applicant occupation,
+REGION_RATING_CLIENT,application_data,Rating of the region where the applicant lives,
+DAYS_BIRTH,application_data,Applicant age represented in days,relative to application date
+DAYS_EMPLOYED,application_data,Days before application when current employment began,relative to application date
+NAME_CONTRACT_STATUS,previous_application,Previous application contract status such as Approved Cancelled Refused or Unused offer,
+CODE_REJECT_REASON,previous_application,Reason code for rejection of previous application,
+CNT_PAYMENT,previous_application,Term of previous credit in number of payments,
+DAYS_DECISION,previous_application,Relative time of decision for previous application,relative to current application
+SK_ID_PREV,previous_application,Identifier for a previous credit application,hashed
